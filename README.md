@@ -42,6 +42,8 @@ Each profile keeps its own Minecraft version, loader, memory and mods. The match
 
 Our own client mod for Minecraft 26.2 to 26.4 with minimap, HUD and performance features. It runs on Minecraft's own Vulkan renderer.
 
+Other VulkanLauncher players get a small icon next to their name, and you see each other's launcher capes. No extra server is involved; your own custom capes stay visible only to you.
+
 <img src="img/game.webp" alt="In game with minimap and HUD" width="100%">
 
 ## At a glance
